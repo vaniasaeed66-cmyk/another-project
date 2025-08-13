@@ -1,0 +1,5 @@
+this line has random value:100
+this line has random value:17
+this line has random value:4
+this line has random value:2
+this is my append line

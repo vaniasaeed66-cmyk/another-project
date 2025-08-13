@@ -1,0 +1,82 @@
+#_ _ number as integer
+#_ _ colour as string
+def __init__ (self,num,col):
+    self.__number = num
+    self.__colour = col
+
+#aii
+def Getnumber (self):
+    return self.__number 
+def Getcolour (self):
+    return self.__colour
+
+ #aiii
+onered   = card (1, "red")
+twored   = card (2, "red")
+threered = card (3, "red") 
+fourred  = card (4, "red")
+fivered  = card (5, "red")
+oneblue  = card (1, "blue")
+twoblue  = card (2, "blue")
+threeblue = card (3, "blue") 
+fourblue = card (4, "blue")
+fiveblue  = card (5,"blue")
+oneyellow  =card(1 ,"yellow")
+oneyellow =card( 2,"yellow")
+oneyellow =card( 3,"yellow")
+oneyellow =card( 4,"yellow")
+oneyellow  =card( 5,"yellow")
+
+#b
+class Hand:
+    #__card :(0.9) of cards
+    #__firstcard as INTEGER
+    #__numberofcards as INTEGER
+    
+    def __init__(self, card1, card2, card3, card4, card5):
+        self.__card = []
+        self.__cards.append (card1)
+        self.__cards.append (card2)
+        self.__cards.append (card3)
+        self.__cards.append (card4)
+        self.__cards.append (card4)
+        self.__cards.append  (card5)
+        self.firstcard = 0
+        self.numberofcards = 5
+
+    def Getcard (self, index):
+        return self.__cards[index]
+player1 = Hand(twored, threered, fourred,fivered, oneyellow)
+player2 = Hand(twoyellow, threeyellow, fouryellow,fiveyellow, oneblue)
+
+#
+def calculatevalue(phand) #perimeter that is player hand is phand
+
+
+score = 0
+for i in range (5):
+    thiscard = phand.Getcard (i)
+    colour= thiscard.getcolour ()
+    if colour == "red":
+        score += 5
+    elif colour== "blue":
+        score += 10
+    else:
+        score+= 15
+    score = score +thiscard.GetNumber ()
+    return score
+
+#cii 
+p1score = calculatevalue (player1)
+p2score = calculatevalue (player2)
+if p1score > p2score:
+    print ("player 1 wins")
+elif p2score > p1score:
+    print 
+else:
+    print("draw game")
+    
+
+
+
+
